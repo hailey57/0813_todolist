@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="date-row">
+      <input type="date" class="date-input" />
+    </div>
+
+    <h1>To Do List</h1>
+
+    <form class="add-form">
+      <input type="text" class="add-input" placeholder="새로운 할 일 입력" />
+      <button type="submit" class="add-btn">추가</button>
+    </form>
+
+    <ul class="todo-list">
+      <li class="todo-item">
+        <span class="todo-text">우유 사기</span>
+        <div class="todo-actions">
+          <button type="button" class="complete-btn">완료</button>
+          <button type="button" class="delete-btn">X</button>
+        </div>
+      </li>
+      <li class="todo-item todo-item--done">
+        <span class="todo-text">숙제 끝내기</span>
+        <div class="todo-actions">
+          <button type="button" class="complete-btn">완료</button>
+          <button type="button" class="delete-btn">X</button>
+        </div>
+      </li>
+      <li class="todo-item">
+        <span class="todo-text">방 청소하기</span>
+        <div class="todo-actions">
+          <button type="button" class="complete-btn">완료</button>
+          <button type="button" class="delete-btn">X</button>
+        </div>
+      </li>
+      <li class="todo-item">
+        <span class="todo-text">픽셀 아트 그리기</span>
+        <div class="todo-actions">
+          <button type="button" class="complete-btn">완료</button>
+          <button type="button" class="delete-btn">X</button>
+        </div>
+      </li>
+    </ul>
+
+    <button type="button" class="reset-btn">초기화</button>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
